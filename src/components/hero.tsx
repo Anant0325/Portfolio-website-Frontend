@@ -1,7 +1,7 @@
 import { Mail, Download, Linkedin, Github } from "lucide-react";
 import profileImage from "@assets/image_1754993040178.png";
 import { motion } from "framer-motion";
-import resumeFile from "@/assets/Anant-Singh-Full-Stack.docx";
+
 
 
 
@@ -54,29 +54,31 @@ export default function HeroSection() {
               >
                 Download Resume
               </a> */}
-              <a
-                 href="/Anant-Singh-Resume.docx"   // change to .pdf if you prefer
-                download
-                  className="
-                    group inline-flex items-center gap-3
-                    rounded-[28px] px-6 py-3
-                    border border-blue-500/80
-                    bg-blue-50/40
-                    text-blue-600 font-semibold
-                    shadow-[inset_0_0_0_1px_rgba(59,130,246,0.15)]
-                    transition
-                    hover:bg-blue-50
-                    hover:border-blue-500
-                    focus:outline-none focus-visible:ring-2 focus-visible:ring-blue-400/60
-                  "
-               >
-              <Download
-                size={20}
-                className="transition group-hover:translate-y-0.5"
-                aria-hidden="true"
-              />
-              <span>Download Resume</span>
-            </a>
+  <a
+  href="/Anant-Singh-Full-Stack.docx"
+  download
+  className="
+    group inline-flex items-center gap-3
+    rounded-[28px] px-6 py-3
+    border border-blue-500/80
+    bg-blue-50/40
+    text-blue-600 font-semibold
+    shadow-[inset_0_0_0_1px_rgba(59,130,246,0.15)]
+    transition
+    hover:bg-blue-50
+    hover:border-blue-500
+    focus:outline-none focus-visible:ring-2 focus-visible:ring-blue-400/60
+  "
+>
+  <Download
+    size={20}
+    className="transition group-hover:translate-y-0.5"
+    aria-hidden="true"
+  />
+  <span>Download Resume</span>
+</a>
+
+
             </div>
           </div>
 
