@@ -1,0 +1,11 @@
+node_modules/
+pnpm-lock.yaml
+yarn.lock
+dist/
+.vite/
+*.log
+.env
+.env.*
+!.env.example
+.DS_Store
+.vscode/
